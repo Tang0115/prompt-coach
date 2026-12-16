@@ -72,7 +72,7 @@ Small jobs don't need all five. If your prompt is already good enough, it says "
 
 ## Practice and progress
 
-`drill me` gives you one bad prompt to fix from memory, then compares yours with a strong version. Next time, it picks something you're weak at or haven't practised for a while.
+`drill me` makes up one bad prompt for you to fix, then compares yours with a strong version. Each drill is new, aimed at what you're weakest at, and gets harder as you improve. Run it inside a project and it uses your real files. Say "drill me from the course" for one of the 122 ready-made prompts instead.
 
 ```text
 Prompt skills: 14 of 30
@@ -96,7 +96,7 @@ Right approach ██████░░░░  3/5  often right
 - `scripts/progress.py`: saves your progress and works out the levels.
 - `references/practice.md`: how drills run.
 - `references/situations.md`: 12 common situations, such as a new project, a bug or a big code review, with prompts to adapt for each.
-- `references/examples.md`: 122 before/after prompts.
+- `references/examples.md`: 122 before/after prompts, used as the standard for drills.
 
 The situations and examples come from a course on agentic software engineering. Both files are generated from it, so edits made here are overwritten the next time they're rebuilt.
 

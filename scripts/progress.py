@@ -3,7 +3,7 @@
 
   progress.py show [--json]
   progress.py add --kind first|drill|rewrite --task "short label" goal=pass done=miss ...
-                  [--example "heading from examples.md"] [--note "habit to watch"]
+                  [--example "bug: coupon total"] [--note "habit to watch"]
   progress.py reset --yes
 
 Skills: goal, where, limits, done, proof, approach. Results: pass or miss.
