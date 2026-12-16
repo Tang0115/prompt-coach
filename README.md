@@ -67,3 +67,7 @@ Small jobs don't need all five. If your prompt is already good enough, it says "
 - `references/examples.md`: 122 before/after prompts.
 
 The situations and examples come from a course on agentic software engineering. Both files are generated from it, so edits made here are overwritten the next time they're rebuilt.
+
+## License
+
+MIT. See `LICENSE`.
